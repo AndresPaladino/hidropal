@@ -20,7 +20,7 @@ def render():
         return
 
     # --- Selector de rango ---
-    _RANGOS = {"30 dias": 30, "90 dias": 90, "Todo": None}
+    _RANGOS = {"30 dias": 30, "365 dias": 365, "Todo": None}
     rango = st.segmented_control(
         "Rango", list(_RANGOS.keys()), default="Todo",
         label_visibility="collapsed", key="rango_analisis",
